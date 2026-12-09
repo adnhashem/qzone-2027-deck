@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>QZone 2027 · نتيجة البحث</title>
+<style>
+  @font-face{font-family:'Almarai';src:local('Almarai');font-weight:300}
+  :root{
+    --ink:#1b1b22; --body:#3a3c44; --muted:#8a8c95; --line:#e7e5df;
+    --card:#faf9f6; --bg:#ffffff;
+    --blue:#0a3a9e; --blue2:#2756c9;
+    --mag:#8e1a7d; --mag2:#b0248f; --purple:#6d1a6d;
+    --green:#0a7a0a; --orange:#d9650a;
+    --soft:#f7f4f8;
+  }
+  @page{size:33.867cm 19.05cm;margin:0}   /* 16:9 landscape */
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{font-family:'Almarai','Rubik',system-ui,sans-serif;color:var(--body);line-height:1.6}
+  .lat{font-family:'Rubik','Almarai',sans-serif}
+  h1,h2,h3,h4{color:var(--ink);font-weight:800;line-height:1.25}
+
+  .slide{width:33.867cm;height:19.05cm;padding:1.5cm 1.9cm 1.25cm;position:relative;overflow:hidden;
+    page-break-after:always;background:var(--bg);display:flex;flex-direction:column}
+  .slide:last-child{page-break-after:auto}
+
+  /* ---- unified brand logo (top-left on every slide) ---- */
+  .brandlogo{display:flex;align-items:center;gap:9px}
+  .brandlogo .ttmark{flex:0 0 auto}
+  .brandlogo .wm{text-align:left;line-height:.84;font-family:'Rubik','Almarai',sans-serif}
+  .brandlogo .wm .the{font-size:11px;color:#b7b7b7;font-weight:300}
+  .brandlogo .wm .team{font-size:20px;color:#9c9c9c;font-weight:300}
+
+  /* ---- shared slide chrome ---- */
+  .s-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+  .s-eyebrow{display:flex;align-items:center;gap:10px}
+  .s-eyebrow .dash{width:30px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue),var(--mag),var(--orange))}
+  .s-eyebrow .num{font-family:'Rubik';font-size:13px;font-weight:800;color:var(--mag);letter-spacing:1px}
+  .s-eyebrow .lbl{font-size:13px;font-weight:800;color:var(--muted);letter-spacing:1px}
+  .s-title{font-size:34px;font-weight:800;color:var(--ink);margin-top:2px;line-height:1.2}
+  .s-sub{font-size:15px;color:var(--muted);margin-top:6px}
+  .s-foot{position:absolute;bottom:.85cm;left:1.9cm;right:1.9cm;display:flex;justify-content:space-between;
+    align-items:center;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+  .s-foot .lat{font-family:'Rubik'}
+  .s-foot .pg{font-family:'Rubik';font-weight:700;color:var(--mag)}
+  .body{flex:1;min-height:0}
+
+  /* ================= COVER (white) ================= */
+  .cover{background:#fff;color:var(--ink);justify-content:center}
+  .cover .c-top{position:absolute;top:1.5cm;right:1.9cm;left:1.9cm;display:flex;justify-content:space-between;align-items:center}
+  .cover .meta-r{font-size:12.5px;color:var(--muted);text-align:right;line-height:1.9}
+  .cover .meta-r b{color:var(--body);font-weight:700}
+  .cover .c-body{position:relative;z-index:2;max-width:90%}
+  .cover .eyebrow-row{display:flex;align-items:center;gap:11px;font-size:14px;font-weight:800;letter-spacing:2px;color:var(--mag)}
+  .cover .eyebrow-row .dash{width:34px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--blue),var(--mag),var(--orange))}
+  .cover h1{font-size:66px;font-weight:800;color:var(--ink);line-height:1.05;margin:16px 0 14px}
+  .cover .client{font-size:22px;color:var(--purple);font-weight:700}
+  .cover .client .lat{color:var(--ink)}
+  .cover .tagline{font-size:18px;color:var(--body);line-height:1.7;margin-top:18px;max-width:82%;font-weight:400}
+  .cover .tagline b{color:var(--mag);font-weight:800}
+  .cover .pills{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .cover .pill{border:1.5px solid var(--line);background:var(--soft);border-radius:24px;padding:9px 18px;font-size:14px;color:var(--purple);font-weight:800}
+  .cover .c-foot{position:absolute;bottom:1.15cm;right:1.9cm;left:1.9cm;display:flex;justify-content:space-between;
+    font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+  .cover .c-foot .lat{font-family:'Rubik'}
+
+  /* ================= VISION ================= */
+  .vision .v-wrap{display:flex;flex-direction:column;justify-content:center;height:100%;gap:26px}
+  .vision .v-statement{font-size:44px;font-weight:800;color:var(--ink);line-height:1.32;max-width:94%}
+  .vision .v-statement .hl{color:var(--mag)}
+  .vision .v-lead{font-size:17px;color:var(--body);line-height:1.75;max-width:82%}
+  .vision .pills{display:flex;gap:12px;flex-wrap:wrap}
+  .vision .pill{border:1.5px solid var(--line);background:var(--soft);border-radius:24px;padding:10px 20px;
+    font-size:15px;color:var(--purple);font-weight:800}
+
+  /* ================= generic cards ================= */
+  .cards{display:grid;gap:16px;height:100%}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .card .ct{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:7px;display:flex;align-items:center;gap:9px}
+  .card .ct .ic{width:11px;height:11px;border-radius:3px;flex:0 0 auto;background:var(--mag)}
+  .card.b .ct .ic{background:var(--blue)} .card.g .ct .ic{background:var(--green)}
+  .card.o .ct .ic{background:var(--orange)} .card.p .ct .ic{background:var(--purple)}
+  .card p{font-size:14px;color:var(--body);line-height:1.65}
+  .card p .lat{color:var(--blue);font-weight:700}
+  .bg-grid{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr}
+
+  /* ================= roadmap horizontal ================= */
+  .road{display:flex;height:100%;align-items:stretch;position:relative;padding-top:26px}
+  .road::before{content:"";position:absolute;top:34px;right:2%;left:2%;height:3px;background:var(--line);border-radius:2px}
+  .rp{flex:1;position:relative;padding:0 16px}
+  .rp .dot{position:absolute;top:26px;right:50%;transform:translateX(50%);width:20px;height:20px;border-radius:50%;
+    background:#fff;border:4px solid var(--mag);box-sizing:border-box}
+  .rp.done .dot{background:var(--green);border-color:var(--green)}
+  .rp.now .dot{border-color:var(--blue)}
+  .rp.now .dot::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--blue)}
+  .rp .rc{margin-top:64px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;height:calc(100% - 64px)}
+  .rp .stg{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:.5px}
+  .rp .nm{font-size:17px;font-weight:800;color:var(--ink);margin:4px 0 8px}
+  .rp .tag{display:inline-block;font-size:11px;font-weight:800;padding:3px 11px;border-radius:20px;margin-bottom:9px}
+  .rp .tag.t-done{background:#eaf5ea;color:var(--green)}
+  .rp .tag.t-now{background:#e9eefb;color:var(--blue)}
+  .rp .tag.t-next{background:#f4eef4;color:var(--purple)}
+  .rp p{font-size:12.5px;color:var(--body);line-height:1.6}
+  .rp p .lat{color:var(--blue);font-weight:700}
+
+  /* ================= scope 3 cols ================= */
+  .scope3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;height:100%}
+  .sc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+  .sc .n{font-family:'Rubik';font-size:15px;font-weight:800;color:#fff;background:var(--ink);width:38px;height:38px;
+    border-radius:10px;display:flex;align-items:center;justify-content:center}
+  .sc h3{font-size:20px;margin:16px 0 4px}
+  .sc .en{font-size:13px;color:var(--blue);font-weight:700;font-family:'Rubik'}
+  .sc p{font-size:14px;color:var(--body);line-height:1.65;margin-top:10px;flex:1}
+  .sc .pill{align-self:flex-start;background:#eaf5ea;color:var(--green);font-weight:800;font-size:13px;
+    padding:5px 15px;border-radius:20px;margin-top:12px}
+
+  /* ================= investment ================= */
+  .invest{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;height:100%}
+  .price-main{background:linear-gradient(135deg,#2a0f28,#5a1550);color:#fff;border-radius:18px;padding:32px 34px;
+    display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+  .price-main::after{content:"";position:absolute;left:-60px;bottom:-90px;width:300px;height:300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(176,36,143,.45),transparent 70%)}
+  .price-main .r{display:flex;justify-content:space-between;font-size:16px;color:#e9d9e6;padding:7px 0}
+  .price-main .r .lat{font-weight:700}
+  .price-main hr{border:none;border-top:1px solid rgba(255,255,255,.25);margin:12px 0}
+  .price-main .tk{font-size:17px;font-weight:800;color:#fff}
+  .price-main .tv{font-size:60px;font-weight:800;color:#ffd9f4;font-family:'Rubik';line-height:1;margin-top:6px}
+  .price-main .tv small{font-size:22px}
+  .price-main .note{font-size:13px;color:#d9b9d4;margin-top:12px;position:relative;z-index:2}
+  .inv-right{display:flex;flex-direction:column;gap:16px}
+  .pay{width:100%;border-collapse:collapse;font-size:15px}
+  .pay th{background:var(--soft);color:var(--ink);font-weight:800;font-size:13.5px;padding:12px 14px;text-align:right;border-bottom:2px solid #ecdcea}
+  .pay th:last-child{text-align:left}
+  .pay td{padding:12px 14px;border-bottom:1px solid var(--line)}
+  .pay .amt{font-family:'Rubik';font-weight:700;text-align:left;color:var(--ink)}
+  .pay tr.tot td{background:#fbf6fa;font-weight:800;border-bottom:none}
+  .pay tr.tot .amt{color:var(--mag)}
+  .amc-side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+  .amc-side .k{font-size:14px;color:var(--muted);font-weight:700}
+  .amc-side .v{font-size:30px;font-weight:800;color:var(--ink);font-family:'Rubik';margin-top:2px}
+  .amc-side .v small{font-size:15px;color:var(--body)}
+  .amc-side .x{font-size:12.5px;color:var(--muted);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+
+  /* ================= maintenance ================= */
+  .amc-hero{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(135deg,#0a3a9e,#2756c9);
+    color:#fff;border-radius:16px;padding:20px 26px;margin-bottom:18px}
+  .amc-hero .t{font-size:22px;font-weight:800;color:#fff}
+  .amc-hero .s{font-size:14px;color:#cdd9f3;margin-top:3px}
+  .amc-hero .v{font-size:40px;font-weight:800;font-family:'Rubik';color:#fff;line-height:1;text-align:left}
+  .amc-hero .v small{font-size:16px;color:#cdd9f3;display:block;font-family:'Almarai';font-weight:400}
+  .amc4{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .ai{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .ai .ico{flex:0 0 auto;width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px}
+  .ai.i1 .ico{background:#e9eefb} .ai.i2 .ico{background:#eaf5ea} .ai.i3 .ico{background:#fbeaf6} .ai.i4 .ico{background:#fdeede}
+  .ai .t{font-size:16px;font-weight:800;color:var(--ink)}
+  .ai .t .lat{font-size:12px;color:var(--muted);font-weight:600}
+  .ai p{font-size:13px;color:var(--body);line-height:1.55;margin-top:2px}
+  .amc-why{margin-top:16px;font-size:13.5px;color:var(--body);line-height:1.65;background:var(--soft);
+    border:1px solid #ecdcea;border-radius:12px;padding:14px 18px}
+  .amc-why b{color:var(--purple)}
+
+  /* ================= close ================= */
+  .close{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;height:100%}
+  .close .terms{list-style:none}
+  .close .terms li{font-size:14px;color:var(--body);line-height:1.5;margin-bottom:11px;position:relative;padding-right:18px}
+  .close .terms li::before{content:"•";position:absolute;right:0;color:var(--mag);font-weight:800;font-size:16px}
+  .exc{display:flex;flex-wrap:wrap;gap:9px;margin:6px 0 18px}
+  .exc .chip{border:1px solid var(--line);border-radius:20px;padding:6px 15px;font-size:13px;color:var(--body);background:#fff}
+  .exc .chip b{color:var(--ink)}
+  .close .r-col{display:flex;flex-direction:column;justify-content:flex-start;gap:26px}
+  .accept{background:var(--soft);border:1px solid #ecdcea;border-radius:16px;padding:20px 22px;font-size:14.5px;
+    color:var(--body);line-height:1.7}
+  .accept b{color:var(--ink)}
+  .sign{display:flex;gap:30px;margin-top:6px}
+  .sign .bx{flex:1;text-align:center}
+  .sign .ln{border-top:2px solid var(--ink);padding-top:10px;font-size:14px;color:var(--body);font-weight:700}
+  .sub-h{font-size:14px;font-weight:800;color:var(--muted);letter-spacing:.5px;margin:2px 0 10px}
+
+  /* ---- additions for this deck ---- */
+  .s-title.big{font-size:38px}
+  .lead{font-size:16.5px;color:var(--body);line-height:1.8;max-width:92%}
+  .src{position:absolute;bottom:1.55cm;right:1.9cm;font-size:11px;color:var(--muted)}
+  .tl{display:flex;justify-content:space-between;position:relative;margin-top:30px;padding-top:6px}
+  .tl::before{content:"";position:absolute;top:16px;right:3%;left:3%;height:3px;background:var(--line)}
+  .tl .t{flex:1;text-align:center;position:relative}
+  .tl .t .d{width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--blue);margin:0 auto 10px}
+  .tl .t.c2 .d{border-color:var(--mag)} .tl .t.c3 .d{border-color:var(--orange)} .tl .t.c4 .d{border-color:var(--green)}
+  .tl .t .y{font-family:'Rubik';font-size:26px;font-weight:800;color:var(--blue)}
+  .tl .t .w{font-size:13px;color:var(--muted)}
+  .stats{display:flex;gap:70px;margin-top:80px}
+  .stat .n{font-family:'Rubik';font-size:78px;font-weight:800;color:var(--blue);line-height:1}
+  .stat .l{font-size:14px;font-weight:800;color:var(--muted);margin-top:6px}
+  .two{display:grid;grid-template-columns:1.05fr 1fr;gap:34px}
+  .sectors{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:14px}
+  .sectors .card{padding:16px 20px}
+  .sectors .card p{font-size:13px;color:var(--muted)}
+  .hosp{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr}
+  .hosp .card .k{font-size:11.5px;font-weight:800;color:var(--blue);letter-spacing:.5px}
+  .hosp .card .ct{margin:2px 0 6px}
+  .layers{grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr}
+  .layers ul{list-style:none;margin-top:6px}
+  .layers .card .ct{font-size:21px}
+  .layers li{font-size:17px;color:var(--body);line-height:1.9;padding-right:14px;position:relative}
+  .layers li::before{content:"•";position:absolute;right:0;color:var(--mag);font-weight:800}
+  .shot{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 6px 22px rgba(30,20,40,.12)}
+  .shot .bar{height:20px;background:#f1efea;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 9px}
+  .shot .bar i{width:7px;height:7px;border-radius:50%;background:#d6d3cb;display:block}
+  .shot img{display:block;width:100%}
+  .cap{font-size:11.5px;color:var(--muted);margin-top:7px;text-align:center}
+  .phone{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 26px rgba(30,20,40,.18);padding:6px;background:#1b1b22}
+  .phone img{display:block;width:100%;border-radius:14px}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .tile .n{font-family:'Rubik';font-size:34px;font-weight:800;color:var(--mag);line-height:1.1}
+  .tile .n small{font-size:15px;color:var(--body);font-family:'Almarai';font-weight:700}
+  .tile p{font-size:13px;color:var(--body);line-height:1.55;margin-top:4px}
+  .note{background:var(--soft);border:1px solid #ecdcea;border-radius:12px;padding:12px 16px;font-size:13px;color:var(--body);line-height:1.65;margin-top:14px}
+  .note b{color:var(--purple)}
+  table.cmp{width:100%;border-collapse:collapse;font-size:14px}
+  table.cmp th{background:var(--soft);color:var(--ink);font-weight:800;font-size:13px;padding:11px 14px;text-align:right;border-bottom:2px solid #ecdcea}
+  table.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
+  table.cmp td.k{font-weight:800;color:var(--ink);white-space:nowrap}
+  table.cmp.big{font-size:20px} table.cmp.big td{padding:15px 18px} table.cmp.big th{font-size:14px}
+  table.cmp td.now{color:var(--body)}
+  table.cmp td.new{color:var(--green);font-weight:700}
+  table.cmp td .lat{font-family:'Rubik'}
+  .dir{display:grid;grid-template-columns:9.6cm 1fr;gap:26px;height:100%}
+  .dir .tx{display:flex;flex-direction:column;gap:9px}
+  .dir .no{font-family:'Rubik';font-size:54px;font-weight:800;color:var(--mag);line-height:1}
+  .dir h3{font-size:30px;line-height:1.25}
+  .dir .imp{align-self:flex-start;background:#f4eef4;color:var(--purple);font-weight:800;font-size:13px;padding:4px 14px;border-radius:20px}
+  .dir .tx h5{font-size:12.5px;font-weight:800;color:var(--muted);letter-spacing:.5px;margin-top:4px}
+  .dir .tx p{font-size:18px;line-height:1.65;color:var(--ink)}
+  .dir .tx .ins{font-size:12px;color:var(--muted)}
+  .dir .im{position:relative}
+  .dir .im .shot{width:100%}
+  .dir .im .phone{position:absolute;bottom:.9cm;left:-12px;width:3.3cm}
+  .five{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:start}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 20px;align-items:start}
+  .grid3 .c .nm{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:6px;display:flex;gap:8px;align-items:center}
+  .grid3 .c .nm b{font-family:'Rubik';color:var(--mag)}
+  .grid3 .shot img{height:4.3cm;object-fit:cover;object-position:top}
+  .five .c .nm{font-size:13.5px;font-weight:800;color:var(--ink);margin-bottom:7px;display:flex;gap:7px;align-items:center}
+  .five .c .nm b{font-family:'Rubik';color:var(--mag)}
+  .five .shot img,.five .phone img{width:100%}
+  .five .phone{padding:4px;border-radius:14px}
+  .five .phone img{border-radius:10px}
+  .ask{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;grid-auto-rows:3.9cm}
+  .ask .card{display:flex;flex-direction:column}
+  .ask .card .q{font-size:21px;font-weight:800;color:var(--ink);line-height:1.5}
+  .ask .card .n{font-family:'Rubik';font-size:13px;font-weight:800;color:var(--mag);margin-bottom:6px}
+  .ask .card p{margin-top:8px;font-size:13px;color:var(--muted)}
+  .endmark{display:flex;align-items:center;gap:22px;margin-top:22px}
+
+@font-face{font-family:'Almarai';src:url(fonts/Almarai-Light.ttf) format('truetype');font-weight:300;font-display:swap}
+@font-face{font-family:'Almarai';src:url(fonts/Almarai-Regular.ttf) format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Almarai';src:url(fonts/Almarai-Bold.ttf) format('truetype');font-weight:500 700;font-display:swap}
+@font-face{font-family:'Almarai';src:url(fonts/Almarai-ExtraBold.ttf) format('truetype');font-weight:800 900;font-display:swap}
+@font-face{font-family:'Rubik';src:url(fonts/Rubik-VariableFont_wght.ttf) format('truetype');font-weight:300 900;font-display:swap}
+@property --pos{syntax:'<percentage>';inherits:true;initial-value:50%}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1);--gold:#a8853a}
+html,body{height:100%;margin:0;background:#ecebe6;overflow:hidden}
+body{-webkit-font-smoothing:antialiased}
+#stage{position:absolute;left:50%;top:50%;width:1280px;height:720px;transform-origin:50% 50%;background:#fff;
+  box-shadow:0 30px 80px rgba(40,30,50,.16),0 2px 8px rgba(40,30,50,.06);border-radius:6px;overflow:hidden}
+.slide{position:absolute!important;inset:0;width:1280px!important;height:720px!important;page-break-after:auto!important;
+  opacity:0;visibility:hidden;transform:translateX(-36px);
+  transition:opacity .45s var(--ease-out),transform .6s var(--ease-out),visibility 0s linear .6s}
+.slide.before{transform:translateX(36px)}
+.slide.is-active{opacity:1;visibility:visible;transform:none;transition:opacity .45s var(--ease-out) .08s,transform .6s var(--ease-out) .08s,visibility 0s}
+.src{bottom:.75cm}
+
+/* staggered reveal: JS tags elements with .rv and --i */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s var(--ease-out),transform .7s var(--ease-out);transition-delay:0s}
+.is-active .rv{opacity:1;transform:none;transition-delay:calc(var(--i) * 60ms + 160ms)}
+
+/* cover */
+.cover h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.cover h1 .w>span{display:inline-block;transform:translateY(105%);transition:transform .8s var(--ease-out)}
+.cover.is-active h1 .w>span{transform:none}
+.cover.is-active h1 .w:nth-child(1)>span{transition-delay:.25s}.cover.is-active h1 .w:nth-child(2)>span{transition-delay:.32s}
+.cover.is-active h1 .w:nth-child(3)>span{transition-delay:.39s}.cover.is-active h1 .w:nth-child(4)>span{transition-delay:.46s}
+.cover.is-active h1 .w:nth-child(5)>span{transition-delay:.53s}
+.cover .star{position:absolute;left:-150px;bottom:-190px;width:620px;height:620px;color:var(--gold);opacity:.16;z-index:0;
+  animation:spin 140s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ttmark g>*{stroke-dasharray:1;stroke-dashoffset:0}
+.is-active .draw g>*{animation:draw 1.3s var(--ease-out) both;animation-delay:calc(var(--g) * 140ms + 150ms)}
+@keyframes draw{from{stroke-dashoffset:1;opacity:0}8%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
+.cover .eyebrow-row .dash,.s-eyebrow .dash{transform-origin:right;transform:scaleX(0);transition:transform .7s var(--ease-out) .15s}
+.is-active .eyebrow-row .dash,.is-active .s-eyebrow .dash{transform:none}
+
+/* timeline line draws in */
+.tl::before{transform-origin:right;transform:scaleX(0);transition:transform 1.4s var(--ease-out) .3s}
+.is-active .tl::before{transform:none}
+
+/* screenshot wipe on direction slides */
+.dir .im .shot{clip-path:inset(0 0 100% 0);transition:clip-path 1s var(--ease-out) .25s}
+.is-active .dir .im .shot{clip-path:inset(0 0 0 0)}
+.dir .im .phone{transition:opacity .6s var(--ease-out),transform .9s var(--ease-out)}
+.dir .im .shot img{transition:opacity .18s ease}
+.seg{display:flex;gap:4px;justify-content:center;margin-top:10px}
+.seg button{font:inherit;font-size:12.5px;font-weight:800;border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:5px 14px;border-radius:20px;cursor:pointer;transition:background-color .2s ease,color .2s ease,border-color .2s ease}
+.seg button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dir .seg{margin-top:12px}
+
+/* live screenshot gentle drift */
+.is-active .kb img{animation:kb 18s ease-in-out both}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1)}}
+
+/* bars */
+.bars{display:grid;grid-template-columns:1fr;gap:22px}
+.bgrp h4{font-size:15px;color:var(--muted);font-weight:800;margin-bottom:10px}
+.br{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;gap:16px;margin-bottom:12px}
+.br .lb{font-size:15px;font-weight:800;color:var(--ink)}
+.br .tr{height:26px;background:#f3f1ec;border-radius:8px;overflow:hidden}
+.br .fill{height:100%;border-radius:8px;transform-origin:right;transform:scaleX(0);transition:transform 1.5s var(--ease-out) .5s;
+  width:calc(var(--v) * 100%);min-width:6px}
+.br .fill.o{background:linear-gradient(270deg,var(--orange),#e8873d)}
+.br .fill.g{background:var(--green)} .br .fill.b{background:var(--blue)}
+.is-active .br .fill{transform:none}
+.br .vl{font-family:'Rubik';font-size:26px;font-weight:800;color:var(--ink);direction:rtl}
+.br .vl small{font-family:'Almarai';font-size:14px;color:var(--muted);font-weight:700}
+
+/* compare slider */
+.cx{display:grid;grid-template-columns:1fr 760px;gap:26px;align-items:start}
+.cx-side .hint{font-size:15px;color:var(--body);line-height:1.7;margin-bottom:14px}
+.chips{display:flex;flex-direction:column;gap:8px}
+.chip{font:inherit;display:flex;align-items:center;gap:10px;text-align:right;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:10px 14px;font-size:15px;font-weight:800;color:var(--ink);cursor:pointer;
+  transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.chip b{font-family:'Rubik';color:var(--mag);width:18px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.on b{color:#ffd9f4}
+.chip:active{transform:scale(.98)}
+.cx-stage{position:relative;aspect-ratio:2160/1350;width:100%;direction:ltr;overflow:hidden;border-radius:12px;border:1px solid var(--line);
+  box-shadow:0 10px 30px rgba(30,20,40,.14);touch-action:none;cursor:ew-resize;user-select:none;--pos:50%;
+  transition:--pos 1.2s var(--ease-in-out)}
+.cx-stage.drag{transition:none}
+.cx-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cx-stage .top{clip-path:inset(0 0 0 var(--pos));transition:opacity .25s ease}
+.cx-stage .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.12),0 0 18px rgba(0,0,0,.25)}
+.cx-stage .knob{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.cx-stage .tag{position:absolute;top:12px;font-size:13px;font-weight:800;padding:5px 12px;border-radius:20px;direction:rtl}
+.cx-stage .tag.l{left:12px;background:rgba(27,27,34,.82);color:#fff}
+.cx-stage .tag.r{right:12px;background:#fff;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+
+/* comparison pips */
+.pips{display:inline-flex;gap:3px;margin-left:8px;vertical-align:middle}
+.pips i{width:9px;height:9px;border-radius:2px;background:var(--line)}
+.pips i.on{background:var(--mag)}
+
+/* chrome */
+#bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:20;background:transparent}
+#bar i{display:block;height:100%;background:linear-gradient(270deg,#0a3a9e,#8e1a7d,#d9650a,#0a7a0a);transform-origin:right;
+  transform:scaleX(var(--p,0));transition:transform .6s var(--ease-out)}
+#ui{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:4px;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border:1px solid rgba(0,0,0,.07);border-radius:30px;padding:4px;
+  box-shadow:0 8px 24px rgba(30,20,40,.12);font-family:'Almarai',sans-serif;direction:rtl;transition:opacity .4s ease}
+body.idle #ui{opacity:0}
+#ui button{font:inherit;border:0;background:transparent;width:38px;height:38px;border-radius:50%;cursor:pointer;color:#1b1b22;
+  display:flex;align-items:center;justify-content:center;font-size:17px;transition:background-color .15s ease}
+#ui button:active{transform:scale(.94)}
+#ui .ct{font-family:'Rubik',sans-serif;font-size:13px;font-weight:700;color:#8e1a7d;min-width:58px;text-align:center;direction:ltr}
+.zone{position:fixed;top:0;bottom:0;width:6vw;z-index:10;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  color:rgba(27,27,34,.35);font-size:30px;opacity:0;transition:opacity .2s ease}
+#zN{left:0} #zP{right:0}
+#index{position:fixed;inset:0;z-index:30;background:rgba(236,235,230,.86);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transition:opacity .25s var(--ease-out),visibility 0s linear .25s;direction:rtl;font-family:'Almarai',sans-serif}
+#index.open{opacity:1;visibility:visible;transition:opacity .25s var(--ease-out)}
+#index ol{list-style:none;margin:0;padding:22px;background:#fff;border-radius:18px;box-shadow:0 30px 80px rgba(40,30,50,.18);
+  columns:2;column-gap:14px;width:min(860px,92vw);transform:translateY(10px) scale(.98);transition:transform .3s var(--ease-out)}
+#index.open ol{transform:none}
+#index li button{font:inherit;width:100%;display:flex;gap:12px;align-items:center;text-align:right;border:0;background:transparent;
+  padding:9px 12px;border-radius:10px;font-size:15px;color:#1b1b22;cursor:pointer;break-inside:avoid}
+#index li button .lat{font-family:'Rubik';font-weight:800;color:#8e1a7d;font-size:13px}
+#index li button.cur{background:#f7f4f8;font-weight:800}
+.five6 .phone img{aspect-ratio:780/1328;object-fit:cover;object-position:top}
+@media (hover:hover) and (pointer:fine){
+  .zone:hover{opacity:1}
+  #ui button:hover{background:#f1efea}
+  .seg button:not(.on):hover{color:var(--ink)}
+  .chip:not(.on):hover{border-color:#cfc9d6}
+  #index li button:hover{background:#f7f4f8}
+}
+@media (prefers-reduced-motion:reduce){
+  .slide,.slide.before{transform:none}
+  .rv{transform:none;transition:opacity .3s ease}
+  .is-active .rv{transition-delay:0s}
+  .cover h1 .w>span{transform:none;transition:none}
+  .cover .star,.is-active .kb img{animation:none}
+  .is-active .draw g>*{animation:none}
+  .dir .im .shot{clip-path:none;transition:none}
+  .br .fill,.tl::before,.eyebrow-row .dash,.s-eyebrow .dash{transition:none;transform:none}
+  .cx-stage{transition:none}
+}
+
+.lat{white-space:nowrap}
+.qz{font-family:'Rubik','Almarai',sans-serif;font-size:21px;color:#9c9c9c;font-weight:300;direction:ltr;letter-spacing:.3px}
+.qz b{color:var(--ink);font-weight:800}
+.cover .qz{font-size:27px}
+.quote{font-size:40px;font-weight:800;color:var(--ink);line-height:1.45;max-width:94%;position:relative;padding-right:34px}
+.quote::before{content:"";position:absolute;right:0;top:12px;bottom:12px;width:6px;border-radius:3px;background:linear-gradient(180deg,var(--blue),var(--mag),var(--orange))}
+.quote .hl{color:var(--mag)}
+.by{font-size:15px;color:var(--muted);font-weight:800;padding-right:34px}
+.verd{display:inline-block;font-size:12.5px;font-weight:800;padding:3px 12px;border-radius:20px;white-space:nowrap}
+.verd.no{background:#fbeceb;color:#b23b3b}.verd.wait{background:#fdf1e2;color:var(--orange)}.verd.yes{background:#eaf5ea;color:var(--green)}
+.card .big{font-family:'Rubik','Almarai';font-size:30px;font-weight:800;color:var(--mag);line-height:1.15;margin-bottom:4px}
+.card .big small{font-family:'Almarai';font-size:14px;color:var(--body);font-weight:700}
+.card.fix{background:#f3f9f3;border-color:#d5e8d5}
+.card .fx{font-size:13px;color:var(--green);font-weight:800;margin-top:8px}
+.br.me .lb{color:var(--mag)} .br .fill.m{background:linear-gradient(270deg,var(--mag),var(--mag2))}
+.br .fill.z{background:var(--green)}
+.tiles4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile .k{font-size:13px;font-weight:800;color:var(--muted)}
+.tile.win{background:#f3f9f3;border-color:#d5e8d5} .tile.win .n{color:var(--green)}
+.tile.lose .n{color:#b23b3b}
+.gate{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.gate .card .ct{font-size:21px}
+.gate .card p{font-size:16px}
+.ask .card .q{font-size:19px}
+.rp p{font-size:13.5px}
+</style>
+</head>
+<body>
+<div id="bar"><i></i></div>
+<main id="stage" aria-live="polite">
+<section class="slide cover">
+  <div class="c-top"><div class="meta-r"><b>التاريخ:</b> 9 ديسمبر 2026<br><b>من:</b> عدنان · <b>إلى:</b> حسن</div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div>
+  <svg class="star" viewBox="-100 -100 200 200" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width=".6">
+<rect x="-70" y="-70" width="140" height="140"/><rect x="-70" y="-70" width="140" height="140" transform="rotate(45)"/>
+<rect x="-46" y="-46" width="92" height="92"/><rect x="-46" y="-46" width="92" height="92" transform="rotate(45)"/>
+<circle r="30"/><circle r="96"/></g></svg><div class="c-body">
+    <div class="eyebrow-row"><span class="dash"></span><span><span class="lat">QZone 2027</span> · نتيجة البحث</span></div>
+    <h1><span class="w"><span>شي</span></span> <span class="w"><span>يخدم</span></span> <span class="w"><span>المتداول</span></span> <span class="w"><span>وما</span></span> <span class="w"><span>ينباق</span></span></h1>
+    <div class="client">بوحسن، سجّلت حوارنا وخلّيت <span class="lat">Claude</span> يبحث فيه. هذا اللي طلع.</div>
+    <div class="tagline">بحث عميق في فكرتنا: منو يبيع شي يشبهها، بكم، شنو يمنعنا بالكويت، و<b>شنو الشي الوحيد اللي ما أحد يقدر يبوقه منا</b>.</div>
+    <div class="pills"><span class="pill">سؤالك</span><span class="pill">اللي لقيناه</span><span class="pill">الفكرة</span><span class="pill">الخطة</span><span class="pill">المطلوب منك</span></div>
+  </div>
+</section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">00</span><span class="lbl">المحتوى</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">شنو بنشوف بهالعرض</h2><div class="body" style="margin-top:16px"><div class="cards" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:1fr 1fr"><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">01</span>سؤالك</div><p>شلون نسوي شي ما ينباق؟</p></div><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">02</span>اللي لقيناه</div><p>السوق، الأسعار، والقانون بالكويت</p></div><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">03</span>الفكرة</div><p>منهج واحد، سوق واحد، ومراجعة عليه</p></div><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">04</span>الخطة</div><p>تجربة 30 يوم قبل أي كود</p></div><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">05</span>الأرقام والمخاطر</div><p>كم نحتاج، وشلون ممكن نفشل</p></div><div class="card"><div class="ct" style="font-size:22px"><span class="lat" style="color:var(--mag);font-weight:800">06</span>المطلوب منك</div><p>ست أشياء ما يقدر يسويها غيرك</p></div></div></div></section>
+<section class="slide vision"><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">01</span><span class="lbl">سؤالك</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">سؤالك كان هو السؤال الصح</h2>
+<div class="body"><div class="v-wrap">
+  <div class="quote">«شلون تسوي فكرة تخدم المتداول <span class="hl">وما يقدر يبوقونها منك؟</span>»</div>
+  <div class="by">حسن، من حوارنا المسجّل</div>
+  <div class="v-lead">قلت إن الأخبار تنباق، والتصميم ينباق، والمؤشرات كلها بالسوق بأقل من 10 دولار. البحث أكد كلامك بالأرقام، ولقى جواب واحد على سؤالك.</div>
+</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">02</span><span class="lbl">اللي لقيناه</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">45 ادعاء دخلت البحث، و14 بس صمدت</h2><div class="body" style="margin-top:16px">
+<p class="lead">كل معلومة لقيناها عطيناها لثلاث مفنّدين شغلهم يكذبونها. اللي ما صمد انرمى. اللي بهالعرض هو اللي صمد فقط.</p>
+<div class="stats" style="margin-top:46px">
+  <div class="stat"><div class="n"><span class="cnt" data-to="150">150</span></div><div class="l">وكيل بحث اشتغلوا</div></div>
+  <div class="stat"><div class="n"><span class="cnt" data-to="45">45</span></div><div class="l">ادعاء انفحص</div></div>
+  <div class="stat"><div class="n" style="color:#b23b3b"><span class="cnt" data-to="31">31</span></div><div class="l">سقط بالتفنيد</div></div>
+  <div class="stat"><div class="n" style="color:var(--green)"><span class="cnt" data-to="14">14</span></div><div class="l">صمد</div></div>
+</div>
+<div class="note" style="margin-top:44px;font-size:15px"><b>حدود البحث:</b> كله من مصادر منشورة. ما قابلنا ولا متداول، وما عندنا بيانات عملاء. الأسعار والقوانين بتاريخ 9 ديسمبر 2026.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">02</span><span class="lbl">اللي لقيناه</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">كل اللي بقائمتنا ينباق، إلا شي واحد</h2><div class="body" style="margin-top:16px"><table class="cmp" style="font-size:16px"><thead><tr><th>الفكرة من حوارنا</th><th>الحكم</th><th>ليش</th></tr></thead><tbody><tr><td class="k" style="white-space:normal">متجر مؤشرات عامة باشتراك</td><td><span class="verd no">لا</span></td><td>أكبر بائع مؤشرات عنده خطة مجانية دائمة</td></tr><tr><td class="k" style="white-space:normal">دفتر صفقات عام بالمحادثة</td><td><span class="verd wait">مو الحين</span></td><td>موجود بالعربي مجاناً ومدفوع</td></tr><tr><td class="k" style="white-space:normal">تحليل سوق مدفوع عند الطلب</td><td><span class="verd wait">موقوف</span></td><td>لين يجينا رأي محامي مكتوب</td></tr><tr><td class="k" style="white-space:normal">متجر معدات غرفة التداول</td><td><span class="verd wait">لا نعرف</span></td><td>ما لقينا رقم عمولة. رابط جانبي بعدين، مو منتج</td></tr><tr><td class="k" style="white-space:normal">بيئة اختبار تبيّن نتايج المؤشر</td><td><span class="verd yes">إي، كدليل ثقة</span></td><td>النتايج المنشورة هي اللي تبيع المؤشر (اقتراح، ما انجرب)</td></tr><tr><td class="k" style="white-space:normal"><b>مؤشر مغلق يطبّق طريقة حسن على الذهب</b></td><td><span class="verd yes">النسخة الأولى</span></td><td>الشي الوحيد اللي ما عند أي منافس</td></tr></tbody></table></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">02</span><span class="lbl">اللي لقيناه</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">20 دولار بالشهر مو ميزة</h2><div class="body" style="margin-top:16px">
+<div class="bars"><div class="bgrp"><h4>السعر الشهري من الصفحات الرسمية · 9 ديسمبر 2026</h4><div class="br" style="margin-bottom:9px"><div class="lb lat">LuxAlgo المجاني</div><div class="tr" style="height:22px"><div class="fill z" style="--v:0.000"></div></div><div class="vl" style="font-size:22px">$0 <small>دفتر و AI وعربي</small></div></div><div class="br" style="margin-bottom:9px"><div class="lb lat">Edgewonk</div><div class="tr" style="height:22px"><div class="fill b" style="--v:0.469"></div></div><div class="vl" style="font-size:22px">$16.4 <small>197 بالسنة</small></div></div><div class="br" style="margin-bottom:9px"><div class="lb lat">TradesViz Pro</div><div class="tr" style="height:22px"><div class="fill b" style="--v:0.571"></div></div><div class="vl" style="font-size:22px">$19.99 <small></small></div></div><div class="br me" style="margin-bottom:9px"><div class="lb lat">إحنا</div><div class="tr" style="height:22px"><div class="fill m" style="--v:0.571"></div></div><div class="vl" style="font-size:22px">$20 <small>اللي فكرنا فيه</small></div></div><div class="br" style="margin-bottom:9px"><div class="lb lat">ChatGPT Plus</div><div class="tr" style="height:22px"><div class="fill b" style="--v:0.571"></div></div><div class="vl" style="font-size:22px">$20 <small></small></div></div><div class="br" style="margin-bottom:9px"><div class="lb lat">LuxAlgo المدفوع</div><div class="tr" style="height:22px"><div class="fill o" style="--v:0.714"></div></div><div class="vl" style="font-size:22px">$24.99 <small>أرخص خطة</small></div></div><div class="br" style="margin-bottom:9px"><div class="lb lat">TradeZella</div><div class="tr" style="height:22px"><div class="fill o" style="--v:1.000"></div></div><div class="vl" style="font-size:22px">$35 <small>دفتر مع AI</small></div></div></div></div>
+<div class="note" style="font-size:15px"><b>المفاجأة:</b> <span class="lat">LuxAlgo</span> أضاف العربي بواجهة معكوسة يوم 23 أكتوبر 2026، ويشمل دفتر الصفقات ووكيل الـ <span class="lat">AI</span>، على الخطة المجانية. وفي ثلاث دفاتر عربية ثانية بين 9.99 و69.99 دولار. يعني «عربي أولاً» بروحه ما يكفي.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">02</span><span class="lbl">اللي لقيناه</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">«حلّل» المدفوع مهدد من أربع جهات</h2><div class="body" style="margin-top:16px">
+<div class="cards" style="grid-template-columns:1fr 1fr;grid-template-rows:auto auto;height:auto"><div class="card b"><div class="ct"><span class="ic"></span>الترخيص</div><div class="big">100,000 <small>د.ك</small></div><p>رأس مال مستشار الاستثمار عند هيئة أسواق المال، ولازم كيان اعتباري. هل ينطبق على تحليل ذهب عند وسيط خارجي؟ مسألة تفسير يحسمها محامي.</p></div><div class="card "><div class="ct"><span class="ic"></span>قراءة الصورة</div><div class="big">تقريبية</div><p>مزوّد النموذج نفسه يقول إن القياس من الصورة تقريبي والعدّ غير دقيق. نِسَب <span class="lat">Harmonic</span> تحتاج دقة.</p></div><div class="card o"><div class="ct"><span class="ic"></span>بوابة الدفع</div><div class="big">نشاط السجل</div><p><span class="lat">Tap</span> يشترط إن اللي نبيعه داخل نشاط السجل التجاري. «تحليل ذهب» بسجل «برمجيات» يعرّض الحساب للإيقاف.</p></div><div class="card g"><div class="ct"><span class="ic"></span>الإعلان</div><div class="big">مرفوض</div><p><span class="lat">Google</span> يرفض «معلومات التداول المضاربي»، و <span class="lat">Meta</span> تحظر إعلانات <span class="lat">CFD</span>. أثرها على مؤشر أو دفتر ما انجرب.</p></div></div>
+<div class="note" style="font-size:15px"><b>الحل:</b> القياس يطلع بكود من بيانات السعر والـ <span class="lat">AI</span> يشرح فقط. وأي مخرج مدفوع يوصف الحالة بدون «اشترِ» أو «بيع» لين يجي الرأي القانوني.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">02</span><span class="lbl">اللي لقيناه</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">الاشتراك الشهري ما يركب على الدفع الكويتي</h2><div class="body" style="margin-top:16px">
+<table class="cmp big"><thead><tr><th>البوابة</th><th>الوضع</th><th>النتيجة</th></tr></thead><tbody><tr><td class="k lat">Stripe</td><td>ما يخدم الكويت</td><td class="new">مو خيار</td></tr><tr><td class="k lat">Tap</td><td>التجديد التلقائي نبنيه إحنا بعد تفعيل يدوي</td><td class="new">ممكن بشغل</td></tr><tr><td class="k lat">KNET</td><td>دينار فقط، والعميل يرجع يدفع بيده كل مرة</td><td class="new">يصلح لدفعة وحدة</td></tr><tr><td class="k lat">MyFatoorah</td><td>عنده اشتراك متكرر جاهز، يتفعل عن طريق مدير الحساب</td><td class="new">نسألهم كتابةً</td></tr></tbody></table>
+<div class="note" style="font-size:16px"><b>القرار:</b> باقة 3 أو 6 شهور مدفوعة مقدماً بدل اشتراك شهري. وهذي تحل أكثر شكوى عند المنافسين: الخصم التلقائي بدون تذكير ورفض الاسترداد.</div></div></section>
+<section class="slide vision"><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">03</span><span class="lbl">الفكرة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">جواب سؤالك</h2>
+<div class="body"><div class="v-wrap">
+  <div class="v-statement">الشي الوحيد اللي ما ينباق <span class="hl">هو طريقتك بالـ <span class="lat">Volume</span></span>، محسوبة من البيانات ومغلقة المصدر.</div>
+  <div class="v-lead">ولا منافس واحد يبيعها. والمتداول الخليجي يشتري من شخص يثق فيه: التوصية الشخصية هي أول سبب لفتح الحسابات بالإمارات بنسبة 42%. وإنت تتداول بالطريقة فعلاً.</div>
+  <div class="pills"><span class="pill">الطريقة ملكك</span><span class="pill">سجل المشترك يتراكم عندنا</span><span class="pill">إنت تتداول فيها</span></div>
+</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">03</span><span class="lbl">الفكرة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">منهج واحد، سوق واحد، ومراجعة عليه</h2><div class="body" style="margin-top:16px"><div class="scope3" style="height:auto"><div class="sc"><div class="n">1</div><h3>المؤشر المغلق</h3><div class="en">Invite-only indicator</div><p>طريقتك على الذهب داخل <span class="lat">TradingView</span>. يبيّن حالة السيولة واكتمال الشروط، ويُحسب من السعر و <span class="lat">tick volume</span>.</p><div class="pill">باب الدخول</div></div><div class="sc"><div class="n">2</div><h3>المراجعة</h3><div class="en">Trade review</div><p>المشترك يرسل صفقاته، وتنراجع مقابل قواعد المؤشر نفسه: «دخلت قبل اكتمال الشرط الثالث». ما نقول له اشترِ.</p><div class="pill">اللي يرجّعه</div></div><div class="sc"><div class="n">3</div><h3>النتايج المنشورة</h3><div class="en">Open results</div><p>نتايج الطريقة على بيانات تاريخية وكشف حسابك الفعلي، منشورة بشفافية. مو لقطات منتقاة.</p><div class="pill">اللي يبيع</div></div></div><div class="note" style="font-size:15px"><b>ليش الذهب أول؟</b> عند وسيط واحد (<span class="lat">Capital.com</span>) الذهب 49.9% من حجم تداول الشرق الأوسط. هذا حجم تداول عند وسيط واحد، مو عدد متداولين.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">03</span><span class="lbl">الفكرة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">رحلة المشترك بخمس خطوات</h2><div class="body" style="margin-top:16px"><div class="road" style="height:9.2cm"><div class="rp"><div class="dot"></div><div class="rc"><div class="stg">الخطوة 1</div><div class="nm">يدفع</div><p>باقة 3 شهور مقدماً، بالدينار</p></div></div><div class="rp"><div class="dot"></div><div class="rc"><div class="stg">الخطوة 2</div><div class="nm">ياخذ الوصول</div><p>نضيفه على المؤشر المغلق في <span class="lat">TradingView</span></p></div></div><div class="rp"><div class="dot"></div><div class="rc"><div class="stg">الخطوة 3</div><div class="nm">يتداول</div><p>على الذهب، بقواعد واضحة قدامه</p></div></div><div class="rp"><div class="dot"></div><div class="rc"><div class="stg">الخطوة 4</div><div class="nm">يرسل صفقاته</div><p>مرة بالأسبوع، نص أو صوت أو كشف</p></div></div><div class="rp now"><div class="dot"></div><div class="rc"><div class="stg">الخطوة 5</div><div class="nm">ياخذ مراجعته</div><p>وين التزم ووين خالف، وشي واحد يصلحه</p></div></div></div><div class="note" style="font-size:15px"><b>بالتجربة:</b> المراجعة يدوية منك ومني. إذا نجحت، نبني المساعد اللي يسويها.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">03</span><span class="lbl">الفكرة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">المساعد الذكي يجي بعدين، فوق شي أثبت نفسه</h2><div class="body" style="margin-top:16px"><div class="cards" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;height:11cm"><div class="card b"><div class="ct" style="font-size:22px"><span class="ic"></span>سولف</div><p style="font-size:15.5px">المتداول يحكي صفقاته نص أو صوت، والمساعد يبني له دفتره. ينبني إذا أثبتنا إنه أحسن من الدفتر العربي المجاني الموجود.</p></div><div class="card g"><div class="ct" style="font-size:22px"><span class="ic"></span>يراجع</div><p style="font-size:15.5px">يطابق كل صفقة على قواعد المؤشر ويطلّع تقرير أسبوعي. هذا أول شي ينبني بعد نجاح التجربة.</p></div><div class="card o"><div class="ct" style="font-size:22px"><span class="ic"></span>حلّل</div><p style="font-size:15.5px">قراءة للسوق على طريقتك عند الطلب. موقوف لين رأي المحامي، وحتى بعدها وصف حالة بدون توصية.</p></div><div class="card p"><div class="ct" style="font-size:22px"><span class="ic"></span>لوحة الفريق</div><p style="font-size:15.5px">إنت تشوف الأخطاء المتكررة عند المشتركين وتحدّث القواعد. نفس فكرة نظام العيادات.</p></div></div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">04</span><span class="lbl">الخطة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">أربع درجات، ولا كود قبل الثالثة</h2><div class="body" style="margin-top:16px"><div class="road" style="height:10.6cm"><div class="rp now"><div class="dot"></div><div class="rc"><div class="stg">الأسبوع 1 و2</div><div class="nm">نحسم ثلاث أسئلة</div><span class="tag t-now">الحين</span><p>محامي كويتي، بوابة الدفع كتابةً، وإنت تكتب الطريقة كقواعد.</p></div></div><div class="rp "><div class="dot"></div><div class="rc"><div class="stg">الأسبوع 3 إلى 6</div><div class="nm">بيع مسبق 30 يوم</div><span class="tag t-next">بدون كود</span><p>لجمهورنا الحالي فقط: المؤشر مع مراجعة أسبوعية يدوية. ونقابل 10 إلى 15 شخص.</p></div></div><div class="rp "><div class="dot"></div><div class="rc"><div class="stg">القرار</div><div class="nm">نبني أو لا</div><span class="tag t-next">بالأرقام</span><p>30 دافع وتجديد 70%: نبني. أقل من 10: لا نبني بهالشكل.</p></div></div><div class="rp "><div class="dot"></div><div class="rc"><div class="stg">بعد النجاح</div><div class="nm">نبني اللي انستخدم</div><span class="tag t-next">كود</span><p>الموقع والدفع ولوحة الفريق، ثم المساعد اللي يراجع.</p></div></div></div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">05</span><span class="lbl">الأرقام والمخاطر</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">100 مشترك تساوي 1.5% من متابعينا</h2><div class="body" style="margin-top:16px">
+<div class="tiles4"><div class="tile lose"><div class="k">10 مشترك · لا نبني</div><div class="n lat">$200 <small>بالشهر</small></div><p>0.15% من 6,457 متابع</p></div><div class="tile win"><div class="k">30 مشترك · عتبة البناء</div><div class="n lat">$600 <small>بالشهر</small></div><p>0.46% من 6,457 متابع</p></div><div class="tile "><div class="k">100 مشترك · هدف أول</div><div class="n lat">$2,000 <small>بالشهر</small></div><p>1.5% من 6,457 متابع</p></div><div class="tile "><div class="k">300 مشترك · بعيد</div><div class="n lat">$6,000 <small>بالشهر</small></div><p>4.6% من 6,457 متابع</p></div></div>
+<div class="gate">
+  <div class="card o"><div class="ct"><span class="ic"></span>اللي ما نعرفه</div><p>التكاليف خانة فاضية نملاها إحنا: رسوم البوابة، حساب <span class="lat">TradingView</span>، الرخصة، ووقتك بالمراجعة. وما لقينا رقم واحد موثّق لتكلفة جلب العميل ولا لنسبة اللي يتركون.</p></div>
+  <div class="card b"><div class="ct"><span class="ic"></span>عن «فلوس وإنت نايم»</div><p>مشترك عند منافس كتب: وقّفت تداول ونسيت ألغي التجديد. عمر المشترك بعمر بقائه بالتداول، فالدخل يبي مشتركين جدد باستمرار. شغل خفيف، بس مو صفر.</p></div>
+</div></div><div class="src">السعر 20 دولار بالشهر. الإيراد قبل أي تكاليف.</div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">05</span><span class="lbl">الأرقام والمخاطر</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">شلون ممكن نفشل، وشنو نسوي عشان لا</h2><div class="s-sub">تخيلنا إن المشروع فشل بعد سنة، وكتبنا الأسباب.</div><div class="body" style="margin-top:16px"><div class="cards" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;height:auto"><div class="card"><div class="ct" style="font-size:17px">نبني 4 شهور بدون مشترك دافع</div><div class="fx">العلاج: بيع مسبق قبل أي كود</div></div><div class="card"><div class="ct" style="font-size:17px">«حلّل» يغلط بنسبة قدام الناس</div><div class="fx">العلاج: القياس بكود، واختبار على 100 نموذج</div></div><div class="card"><div class="ct" style="font-size:17px">العميل ما يرجع يدفع الشهر الثاني</div><div class="fx">العلاج: باقات مدفوعة مقدماً</div></div><div class="card"><div class="ct" style="font-size:17px">الإعلانات تنرفض وما عندنا قناة</div><div class="fx">العلاج: إحالة شفهية ومؤشر مجاني كباب</div></div><div class="card"><div class="ct" style="font-size:17px">البوابة توقف الحساب</div><div class="fx">العلاج: تأكيد كتابي قبل الإطلاق</div></div><div class="card"><div class="ct" style="font-size:17px">ثلاث منتجات بشخصين</div><div class="fx">العلاج: منتج واحد أول</div></div></div><div class="note" style="font-size:15px"><b>أقوى حجة ضدنا:</b> المتداول يبي أحد يقول له «شنو أدخل الحين»، وقنوات التوصيات تعطيه هالشي. مراجع خليجي مدح مؤشر مدفوع لأنه «يسهل فهم متى البيع والشراء». لازم نسأل المتداولين بنفسنا.</div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">05</span><span class="lbl">الأرقام والمخاطر</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">خمس أشياء لا نعرفها للحين</h2><div class="s-sub">أحسن نقولها الحين من إننا نكتشفها بعد ما نبني.</div><div class="body" style="margin-top:16px"><div class="cards" style="grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;height:auto"><div class="card"><div class="ct" style="font-size:18px">هل المتداول العربي يدفع ويستمر؟</div><p style="font-size:14.5px">ما لقينا مثال عربي موثّق واحد. يحسمه البيع المسبق.</p></div><div class="card"><div class="ct" style="font-size:18px">هل طريقتك تشتغل على <span class="lat">tick volume</span>؟</div><p style="font-size:14.5px">إذا تحتاج بيانات <span class="lat">CME</span> الحية بترخيص تجاري، التكلفة تتغير كلياً.</p></div><div class="card"><div class="ct" style="font-size:18px">شنو يقول القانون بالضبط؟</div><p style="font-size:14.5px">قرينا اللائحة من ترجمتها الإنجليزية. الرأي لمحامي كويتي.</p></div><div class="card"><div class="ct" style="font-size:18px">كم واحد من متابعينا نشط؟</div><p style="font-size:14.5px">6,457 متابع، وأقل من 50 شخص نقدر نوصلهم مباشرة.</p></div><div class="card"><div class="ct" style="font-size:18px">هل العربي عند المنافس المجاني زين؟</div><p style="font-size:14.5px">تأكدنا من إعلانه، ما جربناه. ساعة منا تحسمها.</p></div></div></div></section>
+<section class="slide "><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">06</span><span class="lbl">المطلوب منك</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">ست أشياء ما يقدر يسويها غيرك</h2><div class="body" style="margin-top:16px"><div class="ask"><div class="card"><div class="n">01</div><div class="q">اكتب طريقتك كقواعد، بصفحتين</div><p>شروط يقدر شخص ثاني يطبقها. بدونها لا مؤشر ولا مساعد.</p></div><div class="card"><div class="n">02</div><div class="q">على أي بيانات تشتغل؟</div><p><span class="lat">tick volume</span> من الوسيط يكفي، ولا تحتاج عقود الذهب؟</p></div><div class="card"><div class="n">03</div><div class="q">كشف حسابك بالطريقة</div><p>آخر 3 إلى 6 شهور. هذا اللي يبني الثقة.</p></div><div class="card"><div class="n">04</div><div class="q">أي مؤشر من مؤشراتنا الأقرب؟</div><p>نعدّله للذهب بدل ما نبدأ من صفر.</p></div><div class="card"><div class="n">05</div><div class="q">منو أول 20 اسم نعرض عليهم؟</div><p>من الطلاب القدامى والمعارف.</p></div><div class="card"><div class="n">06</div><div class="q">تقبل محتوى قصير؟</div><p>مقاطع تبيّن الطريقة وهي تشتغل، مو دورة ولا أكاديمية.</p></div></div></div></section>
+<section class="slide vision"><div class="s-head"><div class="s-eyebrow"><span class="dash"></span><span class="num">06</span><span class="lbl">الخلاصة</span></div><div class="brandlogo"><div class="qz">The<b>QZone</b></div></div></div><h2 class="s-title">القرار بيد 30 شخص</h2>
+<div class="body"><div class="v-wrap" style="gap:20px">
+  <div class="v-statement" style="font-size:40px">ما نبني منصة الحين. <span class="hl">نبيع طريقتك 30 يوم</span>، والناس تقرر.</div>
+  <div class="gate" style="margin-top:0">
+    <div class="card fix"><div class="ct"><span class="ic" style="background:var(--green)"></span>نبني</div><p>30 شخص أو أكثر دفعوا، و70% جدّدوا، والمحامي والبوابة قالوا مسموح.</p></div>
+    <div class="card"><div class="ct"><span class="ic" style="background:#b23b3b"></span>ما نبني بهالشكل</div><p>أقل من 10 دفعوا، أو أقل من 40% جدّدوا. نكون خسرنا شهر، مو سنة.</p></div>
+  </div>
+  <div class="v-lead">هالأرقام اقتراح، ونعدلها بعد ما نحسب تكاليفنا. متى نقعد؟</div>
+</div></div></section>
+</main>
+<div class="zone" id="zN" title="التالي">‹</div><div class="zone" id="zP" title="السابق">›</div>
+<nav id="ui" aria-label="التنقل">
+  <button id="bP" title="السابق" aria-label="السابق">→</button>
+  <span class="ct" id="ct">01 / 18</span>
+  <button id="bN" title="التالي" aria-label="التالي">←</button>
+  <button id="bI" title="فهرس الشرائح (O)" aria-label="فهرس الشرائح">☰</button>
+  <button id="bF" title="ملء الشاشة (F)" aria-label="ملء الشاشة">⛶</button>
+</nav>
+<div id="index" aria-label="فهرس الشرائح"><ol><li><button data-i="0"><span class="lat">01</span>الغلاف</button></li><li><button data-i="1"><span class="lat">02</span>شنو بنشوف</button></li><li><button data-i="2"><span class="lat">03</span>سؤالك كان هو السؤال الصح</button></li><li><button data-i="3"><span class="lat">04</span>45 ادعاء دخلت البحث، و14 بس صمدت</button></li><li><button data-i="4"><span class="lat">05</span>كل اللي بقائمتنا ينباق، إلا شي واحد</button></li><li><button data-i="5"><span class="lat">06</span>20 دولار بالشهر مو ميزة</button></li><li><button data-i="6"><span class="lat">07</span>«حلّل» المدفوع مهدد من أربع جهات</button></li><li><button data-i="7"><span class="lat">08</span>الاشتراك الشهري ما يركب على الدفع الكويتي</button></li><li><button data-i="8"><span class="lat">09</span>الشي الوحيد اللي ما ينباق: طريقتك</button></li><li><button data-i="9"><span class="lat">10</span>منهج واحد، سوق واحد، ومراجعة عليه</button></li><li><button data-i="10"><span class="lat">11</span>رحلة المشترك بخمس خطوات</button></li><li><button data-i="11"><span class="lat">12</span>المساعد الذكي يجي بعدين، فوق شي أثبت نفسه</button></li><li><button data-i="12"><span class="lat">13</span>أربع درجات، ولا كود قبل الثالثة</button></li><li><button data-i="13"><span class="lat">14</span>100 مشترك تساوي 1.5% من متابعينا</button></li><li><button data-i="14"><span class="lat">15</span>شلون ممكن نفشل، وشنو نسوي عشان لا</button></li><li><button data-i="15"><span class="lat">16</span>خمس أشياء لا نعرفها للحين</button></li><li><button data-i="16"><span class="lat">17</span>ست أشياء ما يقدر يسويها غيرك</button></li><li><button data-i="17"><span class="lat">18</span>القرار بيد 30 شخص</button></li></ol></div>
+<script>
+(() => {
+const stage = document.getElementById('stage');
+const slides = [...stage.querySelectorAll('.slide')];
+const N = slides.length;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ctr = document.getElementById('ct');
+const bar = document.querySelector('#bar i');
+const idx = document.getElementById('index');
+let cur = -1;
+function fit(){
+  const s = Math.min(innerWidth / 1280, innerHeight / 720) * (document.fullscreenElement ? 1 : .96);
+  stage.style.transform = `translate(-50%,-50%) scale(${s})`;
+}
+addEventListener('resize', fit); fit();
+const REVEAL = '.cover .meta-r,.cover .eyebrow-row,.cover .client,.cover .tagline,.cover .pill,' +
+  '.s-eyebrow .lbl,.s-title,.s-sub,.lead,.stat,.tile,.cards>.card,.ask>.card,.gate>.card,.note,.src,table.cmp thead,table.cmp tbody tr,' +
+  '.bgrp h4,.br,.rp,.sc,.quote,.by,.v-statement,.v-lead,.vision .pill';
+slides.forEach(sl => {
+  const seen = new Set(); let i = 0;
+  sl.querySelectorAll(REVEAL).forEach(el => { if (seen.has(el)) return; seen.add(el); el.classList.add('rv'); el.style.setProperty('--i', Math.min(i++, 16)); });
+});
+function count(el){
+  const to = parseFloat(el.dataset.to), dec = +(el.dataset.dec || 0);
+  if (reduce) { el.textContent = to.toFixed(dec); return; }
+  const t0 = performance.now(), dur = 1400, delay = 350;
+  el.textContent = (0).toFixed(dec);
+  const tick = t => {
+    const p = Math.min(Math.max((t - t0 - delay) / dur, 0), 1);
+    el.textContent = (to * (1 - Math.pow(1 - p, 3))).toFixed(dec);
+    if (p < 1 && el.closest('.slide').classList.contains('is-active')) requestAnimationFrame(tick);
+    else el.textContent = to.toFixed(dec);
+  };
+  requestAnimationFrame(tick);
+}
+function go(n){
+  n = Math.max(0, Math.min(N - 1, n));
+  if (n === cur) return;
+  cur = n;
+  slides.forEach((s, i) => {
+    s.classList.toggle('is-active', i === n);
+    s.classList.toggle('before', i < n);
+    s.setAttribute('aria-hidden', i === n ? 'false' : 'true');
+  });
+  slides[n].querySelectorAll('.cnt').forEach(count);
+  ctr.textContent = `${String(n + 1).padStart(2, '0')} / ${N}`;
+  bar.style.setProperty('--p', (n + 1) / N);
+  history.replaceState(null, '', '#/' + (n + 1));
+  idx.querySelectorAll('button').forEach(b => b.classList.toggle('cur', +b.dataset.i === n));
+}
+const next = () => go(cur + 1), prev = () => go(cur - 1);
+function toggleIndex(force){ idx.classList.toggle('open', force ?? !idx.classList.contains('open')); }
+function fullscreen(){ document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); }
+document.addEventListener('fullscreenchange', fit);
+addEventListener('keydown', e => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const k = e.key;
+  if (['ArrowLeft','ArrowDown','PageDown',' ','Enter'].includes(k)) { e.preventDefault(); toggleIndex(false); next(); }
+  else if (['ArrowRight','ArrowUp','PageUp','Backspace'].includes(k)) { e.preventDefault(); toggleIndex(false); prev(); }
+  else if (k === 'Home') go(0);
+  else if (k === 'End') go(N - 1);
+  else if (k === 'f' || k === 'F') fullscreen();
+  else if (k === 'o' || k === 'O' || k === 'g' || k === 'G') toggleIndex();
+  else if (k === 'Escape') toggleIndex(false);
+});
+document.getElementById('bN').onclick = next;
+document.getElementById('bP').onclick = prev;
+document.getElementById('bI').onclick = () => toggleIndex();
+document.getElementById('bF').onclick = fullscreen;
+document.getElementById('zN').onclick = next;
+document.getElementById('zP').onclick = prev;
+idx.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { go(+b.dataset.i); toggleIndex(false); } else toggleIndex(false); });
+let sx = null, sy = null;
+addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+addEventListener('touchend', e => {
+  if (sx === null) return;
+  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) (dx > 0 ? next : prev)();
+  sx = null;
+}, {passive:true});
+let it; const wake = () => { document.body.classList.remove('idle'); clearTimeout(it); it = setTimeout(() => document.body.classList.add('idle'), 2600); };
+addEventListener('pointermove', wake); addEventListener('touchstart', wake, {passive:true}); wake();
+const h = parseInt((location.hash.match(/\d+/) || [1])[0], 10);
+document.fonts?.ready.then(() => go(h - 1)) ?? go(h - 1);
+setTimeout(() => { if (cur < 0) go(h - 1); }, 1200);
+})();
+</script>
+</body>
+</html>
